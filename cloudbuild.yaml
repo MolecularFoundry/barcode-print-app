@@ -30,7 +30,7 @@ steps:
         ORCID_CLIENT_ID=orcid_client_id_esb:latest,
         ORCID_CLIENT_SECRET=orcid_client_secret_esb:latest
       - '--service-account'
-      - 'sample-creators-cloudrun@mf-crucible.iam.gserviceaccount.com'
+      - 'barcode-print-app-runtime@mf-crucible.iam.gserviceaccount.com'
       - '--allow-unauthenticated'
 
 substitutions:
