@@ -43,3 +43,6 @@ substitutions:
 
 images:
   - '${_IMAGE_PATH}'
+
+options:
+  logging: CLOUD_LOGGING_ONLY
